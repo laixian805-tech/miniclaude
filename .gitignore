@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+
+# 环境变量 (包含 API key，绝对不能提交)
+.env
+
+# 运行时记忆
+memory/
+*.jsonl
+
+# IDE
+.vscode/
+.idea/
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 临时文件
+.test_workspace/
